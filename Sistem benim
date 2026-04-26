@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mustafa'nın Sitesi</title>
+</head>
+
+<body style="background:black; color:white; text-align:center;">
+
+<h1>Selam 👋</h1>
+<h2>Ben Mustafa</h2>
+
+<p>15 yaşındayım ve site yapmayı öğreniyorum 😎</p>
+
+<p>Sevdiğim şeyler:</p>
+<ul style="list-style:none;">
+  <li>⚽ Futbol</li>
+  <li>🎮 Oyun oynamak</li>
+  <li>📱 Teknoloji</li>
+</ul>
+
+<button onclick="alert('Hoş geldin kral 😄')">
+  Bana tıkla
+</button>
+
+</body>
+</html>
